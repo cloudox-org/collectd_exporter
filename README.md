@@ -1,8 +1,8 @@
-# Collectd Exporter
+# collectd Exporter
 
 [![RPM builds for EL8, EL9 and EL10](https://github.com/cloudox-org/collectd_exporter/actions/workflows/rpm-build.yml/badge.svg?branch=main)](https://github.com/cloudox-org/collectd_exporter/actions/workflows/rpm-build.yml)
 
-Collectd Exporter RPM builds for EL8,EL9 and EL10
+collectd Exporter RPM builds for EL8, EL9 and EL10
 
 RPM repo available here:
 
