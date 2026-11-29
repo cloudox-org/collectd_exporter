@@ -1,7 +1,7 @@
 # -*- mode: conf -*-
 
 [Unit]
-Description=Collectd stats exporter for Prometheus.
+Description=Prometheus exporter for collectd metrics
 Documentation=https://github.com/prometheus/collectd_exporter
 After=network.target
 

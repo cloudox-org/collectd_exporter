@@ -4,8 +4,8 @@
 
 Name: collectd_exporter
 Version: 0.7.1
-Release: 1%{?dist}
-Summary: Collectd stats exporter for Prometheus.
+Release: 2%{?dist}
+Summary: Prometheus exporter for collectd metrics
 License: ASL 2.0
 URL:     https://github.com/prometheus/collectd_exporter
 
@@ -57,5 +57,8 @@ exit 0
 %{_unitdir}/%{name}.service
 
 %changelog
-* Tue Mar 31 2026 Ivan Garcia <igarcia@cloudox.org> - 0.7.1
+* Sat Nov 28 2026 Ivan Garcia <igarcia@cloudox.org> - 0.7.1-2
+- Publish RPMs as GitHub release assets instead of copying them over SSH
+- Normalize spec summary and changelog
+* Tue Mar 31 2026 Ivan Garcia <igarcia@cloudox.org> - 0.7.1-1
 - Initial packaging for the 0.7.1 branch
